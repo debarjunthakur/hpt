@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> This project has moved. It is now maintained at **<https://github.com/Itshardtofindagoodname/hpt>**.
+
 <p align="center"><img src="docs/logo.svg" alt="hpt logo: the letters h, p and t forming a bunny" width="180" height="180"></p>
 
 # hpt
